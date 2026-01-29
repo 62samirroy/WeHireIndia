@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Brand colors */
+:root {
+    --brand-blue: #0065ff;
+    /* replace with PRIMARY_COLOR_HEX */
+    --brand-blue-hover: #0047cc;
+    /* replace with PRIMARY_HOVER_COLOR_HEX */
+    --brand-blue-light: #e6f0ff;
+}
+
+.brand-bg {
+    background-color: var(--brand-blue);
+}
+
+.brand-hover-bg:hover {
+    background-color: var(--brand-blue-hover);
+}
+
+.brand-text {
+    color: var(--brand-blue);
+}
+
+.brand-hover-text:hover {
+    color: var(--brand-blue-hover);
+}
+
+.brand-border {
+    border-color: var(--brand-blue);
+}
+
+.brand-ring:focus {
+    --tw-ring-color: var(--brand-blue);
+    box-shadow: 0 0 0 3px rgba(0, 101, 255, 0.4);
+}
+
+.brand-hover-border-b:hover {
+    border-color: var(--brand-blue);
+}
+
+/* Hero */
+.hero-bg {
+    background-color: var(--brand-blue-light);
+}
+
+/* Animated text gradient */
+.animated-text {
+    background-image: linear-gradient(90deg, #003c99, #0065ff, #003c99);
+    background-size: 400% 400%;
+    animation: gradient-shift 4s ease infinite;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+    display: inline-block;
+}
+
+.dark .animated-text {
+    background-image: linear-gradient(90deg, #60a5fa, #93c5fd, #60a5fa);
+}
+
+/* Animations */
+@keyframes gradient-shift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fadeInUp {
+    animation: fadeInUp 0.6s ease-out both;
+}
+
+/* Mobile-specific improvements */
+@media (max-width: 640px) {
+    .line-clamp-3 {
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    /* Improve touch targets */
+    button,
+    a {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    /* Better text readability on small screens */
+    p,
+    li {
+        line-height: 1.6;
+    }
+}
+
+/* Prevent horizontal scrolling */
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+@keyframes slideDown {
+  0% { opacity: 0; transform: translateY(-6px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slideDown {
+  animation: slideDown 0.25s ease-out;
+}

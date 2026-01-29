@@ -1,0 +1,20 @@
+[
+  {
+    "scriptname": "Dev Deploy",
+    "host": "69.62.85.181",
+    "username": "root",
+    "password": "Computer@5052",
+    "privateKey": "",
+    "remotePath": "/var/www/dev.phonelab.one",
+    "localDirectoryList": [],
+    "localContentDirectoryList": [
+      "build"
+    ],
+    "cleanDeploy": true,
+    "preDeploymentScript": "npm run build",
+    "postDeploymentScript": "",
+    "connectionType": "SSH",
+    "runInDeployPath": true,
+    "randomId": 41524335
+  }
+]

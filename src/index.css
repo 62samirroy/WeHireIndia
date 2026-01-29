@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800&display=swap');
+
+
+
+/* === Brand Theme Colors === */
+.brand-bg {
+    background-color: #0065ff;
+}
+
+.brand-hover-bg:hover {
+    background-color: #0057e0;
+}
+
+.brand-text {
+    color: #0065ff;
+}
+
+.brand-hover-text:hover {
+    color: #0057e0;
+}
+
+.brand-border {
+    border-color: #0065ff;
+}
+
+.brand-ring:focus {
+    --tw-ring-color: #0065ff;
+}
+
+@keyframes slideDown {
+  0% { opacity: 0; transform: translateY(-6px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slideDown {
+  animation: slideDown 0.25s ease-out;
+}
+html {
+  scroll-behavior: smooth;
+}
